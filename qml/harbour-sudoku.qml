@@ -18,7 +18,7 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
 import "pages"
-import org.nemomobile.configuration 1.0
+import Nemo.Configuration 1.0
 
 ApplicationWindow {
     initialPage: Component { PlayGamePage { } }
